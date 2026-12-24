@@ -218,9 +218,13 @@ Miller Compensation     CMFB
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Authors
 
-**[BANOTH THARUN]**
+**Team Members**
+
+- BANOTH THARUN
+- KUNAL MITTAL
+- ZEET MANDHANA
 
 B.Tech — Microelectronics & VLSI  
 Indian Institute of Technology Mandi
